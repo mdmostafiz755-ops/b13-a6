@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@plugin "daisyui";
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body setup */
+body {
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #111;
+}
+
+/* Remove image overflow issues */
+img {
+  width: 100%;
+  display: block;
+}
