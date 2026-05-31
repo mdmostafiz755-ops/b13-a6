@@ -1,27 +1,8 @@
 @import "tailwindcss";
 @plugin "daisyui";
-/* Reset */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
 
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
-}
-
-/* Body setup */
+/* Global font */
 body {
-  min-height: 100vh;
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #ffffff;
-  color: #111;
-}
-
-/* Remove image overflow issues */
-img {
-  width: 100%;
-  display: block;
+  font-family: "Manrope", sans-serif;
 }
